@@ -83,7 +83,7 @@ client_id,first_name,last_name,address,city,state,zip,primary_phone,payer_type,c
 82,Bethany,Stevens,4196 Brown Ville Suite 671,South Jamie,ID,29679,+1-774-320-7354,Private Pay,Homemaker Services,LPN,Active,2026-08-01,,8,Jason Marshall,494.519.8008x8043
 83,Jamie,Rice,587 Michelle Way Suite 980,South Whitneychester,NJ,70365,(961)696-5704,Medicaid,Homemaker Services,LPN,Active,2026-08-01,,4,Xavier Mullen,+1-989-590-0873x453
 84,Jerry,Murphy,5846 Brooke Path Apt. 785,Lake Benjaminfort,MI,20842,399-422-8874x7818,Medicare,Respite Care,LPN,Active,2026-08-02,,8,Alan Wilson,+1-877-528-7256x5266
-85,Michael,Hardin,5151 Butler Avenue,North Jennifer,DE,52490,220.917.1304x981,Medicare,Respite Care,CNA,Active,2026-08-03,,28,Juan Reid,932.974.0292x301
+85,Michael,Hardin,5151 Butler Avenue,North Jennifer,DE,52490,220.917.1304x981,Medicare,Respite Care,CNA,Discharged - Completed,2026-08-03,2026-11-29,28,Juan Reid,932.974.0292x301
 86,Lee,Benson,723 Wilson Burgs,Williamshire,WA,92116,(414)977-4496,Private Pay,Companion Care,RN,Active,2026-08-03,,14,Mr. Michael Mitchell,453-302-1104x234
 87,Benjamin,Kaiser,578 Gina Bridge Apt. 965,Karafort,VA,39256,329-316-0838,Medicare,Skilled Nursing,LPN,Discharged - Completed,2026-08-03,2026-11-14,6,Robert Moore,750-567-7480x011
 88,Michael,Anderson,703 Archer Falls Suite 863,East Cynthiaview,DE,29046,7656886290,Medicare,Companion Care,LPN,Discharged - Completed,2026-08-04,2026-08-04,6,Amanda Ewing,(548)573-6868
@@ -265,3 +265,6 @@ client_id,first_name,last_name,address,city,state,zip,primary_phone,payer_type,c
 264,Taylor,Farley,165 Fowler Road,Charlesport,VT,51148,(570)647-7561,LTC Insurance,Homemaker Services,CNA,Active,2026-11-28,,20,Carl Rice,+1-660-823-9906x47729
 265,Pamela,Evans,70223 Richardson Avenue Apt. 681,Natalieview,NV,71531,771-628-8645x94505,LTC Insurance,Respite Care,LPN,Active,2026-11-28,,14,Stephanie Sanchez,+1-477-994-0366x159
 266,Kimberly,Lowery,39976 Stuart Burgs,Matthewburgh,IL,85506,+1-846-310-4597,Medicare,Skilled Nursing,CHHA,Active,2026-11-28,,8,Amanda Miller,(592)559-5994
+267,Edward,Mays,964 Rivas Harbor,Tamifurt,FL,64688,533-235-9677,Medicaid,Personal Care,RN,Active,2026-11-29,,40,James Martin,752.231.0319
+268,William,Quinn,12557 Clark Knoll Apt. 123,Haneyside,NM,77098,504-681-6886x27567,Medicare,Homemaker Services,LPN,Active,2026-11-29,,20,Frank Peterson,(455)515-2561x9296
+269,Michael,Jackson,05767 King Trail Suite 950,Port Kathleenside,NY,11745,6585200687,LTC Insurance,Companion Care,CNA,Active,2026-11-29,,20,Pamela Jackson,439-807-5734x9032
