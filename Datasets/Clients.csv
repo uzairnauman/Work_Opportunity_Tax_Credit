@@ -227,7 +227,7 @@ client_id,first_name,last_name,address,city,state,zip,primary_phone,payer_type,c
 226,Joseph,Sanders,571 Monique Orchard Suite 130,Masonchester,IN,51872,(339)721-0727x2610,Private Pay,Personal Care,CNA,Active,2026-11-03,,20,Daniel Coleman,453.417.6441
 227,Jacob,Davis,9411 James Unions,East Keith,RI,16789,443.558.3591,LTC Insurance,Personal Care,CHHA,Active,2026-11-04,,10,Jeffrey Kelley,001-919-857-5972x201
 228,Nicole,Mitchell,0953 Hendricks Walks,West Charles,WV,6680,(333)719-9262x3279,Private Pay,Respite Care,LPN,Active,2026-11-05,,6,Paul Wright,850-611-5565
-229,Daniel,Cohen,453 Vanessa Rue,West Michael,NY,21244,001-598-328-9812,Medicare,Respite Care,CG,Active,2026-11-05,,10,Donald Pierce,(222)489-4283
+229,Daniel,Cohen,453 Vanessa Rue,West Michael,NY,21244,001-598-328-9812,Medicare,Respite Care,CG,Discharged - Completed,2026-11-05,2026-12-03,10,Donald Pierce,(222)489-4283
 230,Erika,Clark,6030 Stuart Walk Suite 249,South Crystal,KY,86679,579-720-6944,LTC Insurance,Personal Care,CG,Active,2026-11-06,,4,Cole Reyes,(917)590-1241x2374
 231,Austin,Johnson,071 Williams Meadows Suite 215,New Nathan,DC,84019,7749910352,Medicaid,Personal Care,CHHA,Discharged - Completed,2026-11-07,2026-11-08,20,Chloe Benitez,647.799.1177
 232,Leslie,Wilkinson,764 Rose Square Apt. 607,Torresberg,IL,91582,348.681.3804x84842,LTC Insurance,Companion Care,LPN,Active,2026-11-07,,8,Stephen Mckinney,(786)365-8019x7682
@@ -269,3 +269,5 @@ client_id,first_name,last_name,address,city,state,zip,primary_phone,payer_type,c
 268,William,Quinn,12557 Clark Knoll Apt. 123,Haneyside,NM,77098,504-681-6886x27567,Medicare,Homemaker Services,LPN,Active,2026-11-29,,20,Frank Peterson,(455)515-2561x9296
 269,Michael,Jackson,05767 King Trail Suite 950,Port Kathleenside,NY,11745,6585200687,LTC Insurance,Companion Care,CNA,Active,2026-11-29,,20,Pamela Jackson,439-807-5734x9032
 270,James,Mason,130 Robert Courts Apt. 440,North Melissa,FM,59604,373.307.3702x93150,Medicaid,Respite Care,CHHA,Active,2026-11-30,,20,Joseph Patel,+1-765-947-1163
+271,Shane,Collins,771 Clark Bypass Apt. 578,Chenmouth,AS,80608,(591)836-4130x0933,LTC Insurance,Homemaker Services,LPN,Active,2026-12-03,,4,Kristine Reed,(628)275-5400x6276
+272,Jacob,Richardson,9601 Rhodes Turnpike,Longmouth,MA,14806,(233)493-0754x0183,LTC Insurance,Skilled Nursing,CG,Active,2026-12-03,,4,Nicholas Carson,+1-592-848-2053x5544
