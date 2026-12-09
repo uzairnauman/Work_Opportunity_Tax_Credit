@@ -170,7 +170,7 @@ client_id,first_name,last_name,address,city,state,zip,primary_phone,payer_type,c
 169,Matthew,Fitzpatrick,80435 Davis Gardens,Juanchester,MS,17094,+1-719-399-5580x4207,Medicare,Homemaker Services,CNA,Active,2026-09-28,,10,Bethany Morris,001-562-778-6672x73472
 170,Laura,Anderson,18037 Jason Village Apt. 569,West Nicholasfort,MS,88028,001-649-940-4948x77621,Medicare,Companion Care,LPN,Discharged - Completed,2026-09-28,2026-11-24,28,Luis Miller,001-795-665-3525
 171,Paula,Peck,157 Alicia Mills Apt. 008,Rodriguezton,DC,87339,5655273313,LTC Insurance,Companion Care,CHHA,Active,2026-09-29,,4,Jessica Beasley,(552)476-1251x6620
-172,Scott,Pace,13737 Donald Manors,Ralphfort,RI,8859,001-428-323-0866x05822,Medicaid,Respite Care,CG,Active,2026-09-29,,20,Richard Heath,614.362.0874x08337
+172,Scott,Pace,13737 Donald Manors,Ralphfort,RI,8859,001-428-323-0866x05822,Medicaid,Respite Care,CG,Discharged - Hospitalized,2026-09-29,2026-12-09,20,Richard Heath,614.362.0874x08337
 173,Haley,Patterson,0872 Thomas Plaza Suite 623,Michaelmouth,NC,85091,+1-497-880-2351x52976,Medicaid,Personal Care,RN,Discharged - Completed,2026-09-30,2026-11-20,20,Jean Hodges,+1-290-599-3176
 174,Amanda,Harris,729 Ricky Dale,South Michaelport,VA,90624,+1-586-215-5063x50189,VA Benefits,Personal Care,RN,Active,2026-09-30,,10,Michelle Elliott,001-402-987-1878x525
 175,Justin,Smith,44665 Miller Avenue Suite 700,Elizabethchester,AZ,34673,001-577-449-6445,Medicare,Personal Care,LPN,Discharged - Completed,2026-09-30,2026-10-13,6,Travis Norman,742-580-4117x189
@@ -274,3 +274,4 @@ client_id,first_name,last_name,address,city,state,zip,primary_phone,payer_type,c
 273,Amy,Richmond,7227 Brown Pass,Jordanbury,NH,22925,(810)684-6682x27094,Private Pay,Respite Care,CNA,Active,2026-12-04,,4,Ashley Young,(996)881-8999x64073
 274,Jesus,Shepard,610 Shelly Drive,Mccannburgh,NC,16931,451-748-1000,Medicaid,Respite Care,CG,Active,2026-12-04,,40,Deanna Avery,843.497.5524x8223
 275,Michael,Williams,438 Richard Field,North Matthew,TN,16684,559.838.5371x652,VA Benefits,Skilled Nursing,CG,Active,2026-12-06,,4,Rachel Stevens,001-848-257-3914x42450
+276,Benjamin,Peterson,70002 Jason Corners,West Lisahaven,NJ,99494,750.781.1139x8011,Medicare,Homemaker Services,LPN,Active,2026-12-09,,28,Kathleen Morales,001-315-422-0545x014
