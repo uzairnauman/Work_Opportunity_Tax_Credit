@@ -53,7 +53,7 @@ client_id,first_name,last_name,address,city,state,zip,primary_phone,payer_type,c
 52,James,Stone,33411 David Creek Apt. 510,North Michael,TN,57586,500-842-1389,VA Benefits,Homemaker Services,RN,Active,2026-07-09,,40,Joshua Allen,+1-938-501-1812x158
 53,Stephen,Graves,362 Tara Fork,Port Jessicatown,MT,95522,(739)757-5995x230,Medicare,Skilled Nursing,RN,Active,2026-07-09,,8,Tracey Mitchell,001-972-667-4734x741
 54,Jeremy,Lynch,33844 Albert Parkway Suite 311,East Michelebury,OK,10129,+1-598-865-4199x689,Medicare,Companion Care,CG,Active,2026-07-09,,6,Alexis Vasquez,5103826030
-55,Linda,Clarke,7937 George Junction,Wilsonmouth,IL,76177,001-270-638-9790x69873,Private Pay,Respite Care,CG,Active,2026-07-10,,40,Amy Romero,001-878-355-3779x985
+55,Linda,Clarke,7937 George Junction,Wilsonmouth,IL,76177,001-270-638-9790x69873,Private Pay,Respite Care,CG,Discharged - Family Request,2026-07-10,2026-12-12,40,Amy Romero,001-878-355-3779x985
 56,Claudia,Rodriguez,245 Kelsey Cove Apt. 923,South Robertville,HI,19216,+1-909-522-6893,LTC Insurance,Companion Care,CG,Discharged - Completed,2026-07-11,2026-09-09,20,Christy Cruz,395-549-6231
 57,Donald,Burns,060 Campbell Ports Suite 890,North Frederickbury,VA,15187,(929)662-6119x4987,LTC Insurance,Respite Care,CNA,Active,2026-07-13,,6,Tony Lowe,268-566-1703
 58,Jessica,Meyer,49127 Kyle Stravenue,North Barbara,IA,88500,(301)788-0629x1461,VA Benefits,Personal Care,LPN,Discharged - Completed,2026-07-16,2026-12-10,28,Andrea Henry,(599)825-0247x9799
@@ -278,3 +278,6 @@ client_id,first_name,last_name,address,city,state,zip,primary_phone,payer_type,c
 277,Barbara,Turner,743 Novak Port Apt. 504,Port John,CT,41408,(343)298-3942x9861,Medicaid,Companion Care,CG,Active,2026-12-10,,40,Adam Ramirez,(741)484-9303
 278,Joanne,Hall,1077 Katherine Locks,Lake Charlesfort,MD,19107,(572)338-0910x38618,Medicare,Homemaker Services,RN,Active,2026-12-10,,4,Helen Gutierrez,522-820-5492x41756
 279,Thomas,Hamilton,460 Catherine Fort Suite 245,Hutchinsonport,LA,4548,727-918-3669x05283,Private Pay,Skilled Nursing,CNA,Active,2026-12-10,,40,Amanda Delgado,207.354.8369x640
+280,Taylor,Singleton,64082 Jonathan Via,Nelsonport,AK,69010,555.674.4482x34433,Medicaid,Companion Care,CHHA,Active,2026-12-12,,6,Amanda Newton,(552)629-9667x88966
+281,Emily,Bowen,95941 Robert Gardens,Brandtside,GA,37701,001-831-557-7774x271,LTC Insurance,Skilled Nursing,CG,Active,2026-12-12,,4,Valerie Arellano,895.608.3230
+282,Steven,Forbes,8352 Ashley Extension Suite 309,North Jessica,KY,23290,827-892-0555x403,Private Pay,Personal Care,LPN,Active,2026-12-12,,28,Linda Wells,916-333-5684x640
