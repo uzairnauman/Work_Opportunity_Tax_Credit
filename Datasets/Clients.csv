@@ -127,7 +127,7 @@ client_id,first_name,last_name,address,city,state,zip,primary_phone,payer_type,c
 126,Joseph,Mason,7327 Monroe Islands,East Meganland,ND,96147,001-772-760-3965x95750,Private Pay,Respite Care,CG,Active,2026-08-27,,20,Deborah Hinton,(611)589-4977
 127,Andrew,Murphy,1619 Bradley Dale,West Laurastad,TN,75725,357.482.6932x0789,LTC Insurance,Skilled Nursing,LPN,Discharged - Family Request,2026-08-28,2026-09-15,20,Mr. Danny Blevins,(906)605-4885x72284
 128,Eric,Simmons,8311 Lisa Track Apt. 770,Joseshire,FL,24202,378.785.0914x7195,Medicare,Personal Care,CHHA,Active,2026-08-29,,40,Sara Curtis,001-318-932-6715x87073
-129,Cassandra,Miller,588 Laura Ranch Apt. 747,Port Bradleyport,NV,48400,716-685-8651x14121,Medicare,Homemaker Services,RN,Active,2026-08-30,,14,April Irwin,+1-581-861-6115x0337
+129,Cassandra,Miller,588 Laura Ranch Apt. 747,Port Bradleyport,NV,48400,716-685-8651x14121,Medicare,Homemaker Services,RN,Discharged - Hospitalized,2026-08-30,2026-12-15,14,April Irwin,+1-581-861-6115x0337
 130,Jonathan,Montes,86620 Joseph Rue Suite 891,West Johnton,AL,94406,001-405-832-3792,Medicare,Skilled Nursing,CNA,Discharged - Completed,2026-08-30,2026-11-27,14,Christopher Love,763.790.2276x523
 131,Paul,Brady,829 Denise Landing,East Vanessaton,MO,79779,001-838-655-9733x5850,Medicare,Respite Care,CNA,Active,2026-09-01,,28,Marilyn Alvarado,001-310-332-3625x22315
 132,Caleb,Harrison,009 Kathryn Passage,Sheltonmouth,MO,87108,+1-637-483-4456x342,Medicaid,Respite Care,RN,Active,2026-09-02,,20,Samantha Paul,2285921192
@@ -284,3 +284,6 @@ client_id,first_name,last_name,address,city,state,zip,primary_phone,payer_type,c
 283,Pamela,Green,656 Daniel Fork Apt. 191,Port Jessicaburgh,TX,13894,+1-720-609-0123,VA Benefits,Companion Care,CG,Active,2026-12-13,,20,Cynthia Farmer,(879)770-7276
 284,Alec,Jones,508 Lawson Terrace,Sandovalstad,AL,23185,+1-309-337-3472x23808,VA Benefits,Personal Care,CHHA,Active,2026-12-13,,14,Andrew Gomez,+1-290-684-0009x5668
 285,Sarah,Dorsey,4277 Megan Mills Suite 894,North Anthony,WY,96996,001-487-273-7863x6479,Medicaid,Skilled Nursing,CNA,Active,2026-12-13,,10,Sandra Willis,001-345-878-2825x1190
+286,Justin,Taylor,415 Bianca Mountain,Port Joshua,MS,90309,(918)352-5057,LTC Insurance,Homemaker Services,LPN,Active,2026-12-15,,28,Deborah Pearson,001-428-404-2305x06283
+287,Erin,Terry,756 Joshua Center,South Anthony,TX,99366,(544)680-4404x6095,LTC Insurance,Homemaker Services,CG,Active,2026-12-15,,10,Brianna Jones,569.318.2740x3747
+288,Cynthia,Serrano,789 Ann Run Apt. 374,Gomezstad,GA,00653,678.426.4222x71759,VA Benefits,Companion Care,CHHA,Active,2026-12-15,,10,Lindsay Lee,788.520.4951x620
