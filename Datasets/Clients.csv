@@ -136,7 +136,7 @@ client_id,first_name,last_name,address,city,state,zip,primary_phone,payer_type,c
 135,Johnathan,Nichols,70442 Huber Extensions,New Christopher,MD,6986,001-747-998-1289,VA Benefits,Personal Care,LPN,Active,2026-09-04,,28,Jorge Kent,620.995.7449
 136,Craig,Vasquez,9391 Jake Road Apt. 316,Port Terri,PA,87928,238.961.8398x5582,Medicare,Skilled Nursing,LPN,Active,2026-09-04,,6,Joseph Miller,569-993-7906x76473
 137,Emily,Mosley,971 Scott Locks,Warrenstad,LA,24808,967.713.5263,Medicare,Respite Care,RN,Active,2026-09-04,,20,Kathryn Smith,001-237-977-5646
-138,Kathy,Smith,95583 Jeremy Valley Apt. 882,Ashleyton,OH,38951,573.989.9090x506,VA Benefits,Skilled Nursing,LPN,Active,2026-09-05,,4,Dillon Gregory,(713)943-2382x392
+138,Kathy,Smith,95583 Jeremy Valley Apt. 882,Ashleyton,OH,38951,573.989.9090x506,VA Benefits,Skilled Nursing,LPN,Discharged - Hospitalized,2026-09-05,2026-12-16,4,Dillon Gregory,(713)943-2382x392
 139,Rebecca,Walker,993 Troy Ferry,Port Jeffreybury,MA,23760,538-362-9408x172,Private Pay,Companion Care,CG,Active,2026-09-05,,28,Scott Harris,001-814-785-9387x0634
 140,Debra,Adkins,279 White Parks,West Janestad,MP,8764,(427)672-4574x11046,Private Pay,Companion Care,RN,Active,2026-09-06,,40,Brandon Morrison,(633)778-4272
 141,Barry,Hogan,348 Mccall Estate Suite 337,Port Mary,PR,94151,001-700-329-5112x87214,Medicare,Personal Care,CHHA,Active,2026-09-06,,28,Tanya Leon,001-287-457-8218x40300
@@ -286,4 +286,4 @@ client_id,first_name,last_name,address,city,state,zip,primary_phone,payer_type,c
 285,Sarah,Dorsey,4277 Megan Mills Suite 894,North Anthony,WY,96996,001-487-273-7863x6479,Medicaid,Skilled Nursing,CNA,Active,2026-12-13,,10,Sandra Willis,001-345-878-2825x1190
 286,Justin,Taylor,415 Bianca Mountain,Port Joshua,MS,90309,(918)352-5057,LTC Insurance,Homemaker Services,LPN,Active,2026-12-15,,28,Deborah Pearson,001-428-404-2305x06283
 287,Erin,Terry,756 Joshua Center,South Anthony,TX,99366,(544)680-4404x6095,LTC Insurance,Homemaker Services,CG,Active,2026-12-15,,10,Brianna Jones,569.318.2740x3747
-288,Cynthia,Serrano,789 Ann Run Apt. 374,Gomezstad,GA,00653,678.426.4222x71759,VA Benefits,Companion Care,CHHA,Active,2026-12-15,,10,Lindsay Lee,788.520.4951x620
+288,Cynthia,Serrano,789 Ann Run Apt. 374,Gomezstad,GA,653,678.426.4222x71759,VA Benefits,Companion Care,CHHA,Active,2026-12-15,,10,Lindsay Lee,788.520.4951x620
