@@ -197,7 +197,7 @@ client_id,first_name,last_name,address,city,state,zip,primary_phone,payer_type,c
 196,Cassandra,Murphy,724 Brian Wells Suite 709,Wellsview,VI,24111,(689)268-6250x2830,LTC Insurance,Skilled Nursing,CG,Active,2026-10-16,,8,William Evans,001-307-898-2156x965
 197,Larry,Collins,871 Emily Street,Port Ryan,MS,97331,+1-285-701-2077x0450,Private Pay,Companion Care,RN,Active,2026-10-16,,20,Michael Butler II,(555)886-8330
 198,Nicholas,Robles,26844 Parsons Crescent,Estradaville,AL,32986,375.713.5695x35872,Medicaid,Homemaker Services,RN,Active,2026-10-18,,4,Darrell Williams,001-547-529-8499x65574
-199,Nicholas,Hernandez,390 Monica Plaza,South Stephen,TX,17277,(614)957-7383,LTC Insurance,Homemaker Services,LPN,Active,2026-10-18,,20,Brandi Thomas,4189760115
+199,Nicholas,Hernandez,390 Monica Plaza,South Stephen,TX,17277,(614)957-7383,LTC Insurance,Homemaker Services,LPN,Discharged - Hospitalized,2026-10-18,2026-12-20,20,Brandi Thomas,4189760115
 200,Tony,Robinson,1792 Rogers Hollow,South Joseph,KY,73551,(264)971-8529,LTC Insurance,Homemaker Services,LPN,Active,2026-10-19,,28,Jordan Jenkins,301-671-4793
 201,Alicia,Carter,0087 Jon Highway Apt. 007,Jonathanmouth,MT,46624,980-293-0518x51123,Private Pay,Skilled Nursing,CNA,Active,2026-10-19,,6,Gabriel Martin,001-521-810-1789x678
 202,Jaime,Schneider,7841 Lewis Flat Apt. 408,Brendafort,TX,87310,(784)380-4785x277,LTC Insurance,Companion Care,CNA,Active,2026-10-20,,20,Larry Roy,238.393.8270x294
@@ -289,3 +289,6 @@ client_id,first_name,last_name,address,city,state,zip,primary_phone,payer_type,c
 288,Cynthia,Serrano,789 Ann Run Apt. 374,Gomezstad,GA,653,678.426.4222x71759,VA Benefits,Companion Care,CHHA,Active,2026-12-15,,10,Lindsay Lee,788.520.4951x620
 289,Jessica,Young,915 Nicole Falls,Chavezbury,VI,48147,+1-367-337-8766x70887,VA Benefits,Respite Care,RN,Active,2026-12-16,,14,Robert Fuller,5902162914
 290,Arthur,Gillespie,29512 Jeffrey Roads Apt. 602,Port Ronald,VI,78526,+1-978-660-3888x08003,Medicaid,Respite Care,CNA,Active,2026-12-17,,28,Brad Holt,+1-618-909-9257x896
+291,John,Cole,39163 Stacey Burgs Apt. 812,South Paigeberg,CO,46696,+1-525-652-9680x53203,Medicaid,Homemaker Services,LPN,Active,2026-12-20,,6,Leslie Alvarado,+1-646-467-7547x4041
+292,Heather,Smith,54966 Hopkins Rapid,Collinfurt,VT,93651,715-275-7477,LTC Insurance,Skilled Nursing,CNA,Active,2026-12-20,,28,Daniel Smith,(434)502-8814x174
+293,Sarah,Wilkinson,53225 Wilson Locks Apt. 070,Sandraview,VA,35049,348-996-4573x5315,Medicaid,Homemaker Services,CHHA,Active,2026-12-20,,6,Robin Bennett,+1-679-421-9513x1635
