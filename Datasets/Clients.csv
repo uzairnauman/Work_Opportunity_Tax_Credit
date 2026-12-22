@@ -252,7 +252,7 @@ client_id,first_name,last_name,address,city,state,zip,primary_phone,payer_type,c
 251,Molly,Phelps,99187 Nicholas Ridge Suite 443,Charlesmouth,NC,93450,653.286.5164,VA Benefits,Respite Care,CNA,Active,2026-11-17,,4,Casey Peck,+1-494-751-5482x2214
 252,Brenda,Harrison,47019 Kaufman Stravenue Suite 061,Harringtonbury,FM,43552,001-592-415-2617x770,Medicare,Personal Care,CG,Active,2026-11-18,,8,Christopher Morris,559-899-4590x24892
 253,Matthew,Caldwell,06925 Melissa Ports Apt. 718,Coxfort,GU,97197,805.231.4263x2829,Medicare,Personal Care,LPN,Active,2026-11-18,,6,Eric Morgan,+1-690-575-9459
-254,Terry,Lucero,7866 Patel Stravenue,Huffland,TX,42948,742.710.6312x414,Medicare,Skilled Nursing,RN,Active,2026-11-18,,10,Michelle Smith,500-301-8476
+254,Terry,Lucero,7866 Patel Stravenue,Huffland,TX,42948,742.710.6312x414,Medicare,Skilled Nursing,RN,Discharged - Deceased,2026-11-18,2026-12-22,10,Michelle Smith,500-301-8476
 255,Hannah,Jimenez,70891 Joshua Villages Suite 659,New Ernestfurt,OK,25142,(770)698-5181x4614,Medicare,Respite Care,RN,Active,2026-11-19,,8,Johnathan Davis,(627)825-2648
 256,Jody,Brown,180 Nichols Garden Suite 928,East Kyle,IL,44164,+1-540-688-3329x972,LTC Insurance,Personal Care,CNA,Active,2026-11-19,,14,Kevin Gibson,001-586-512-6182x36337
 257,Matthew,Snow,34118 Rowe Causeway Apt. 662,South Alyssamouth,MP,43688,947.808.9332x866,LTC Insurance,Homemaker Services,CNA,Active,2026-11-19,,20,Melvin Wyatt,001-552-705-6562x960
@@ -292,3 +292,5 @@ client_id,first_name,last_name,address,city,state,zip,primary_phone,payer_type,c
 291,John,Cole,39163 Stacey Burgs Apt. 812,South Paigeberg,CO,46696,+1-525-652-9680x53203,Medicaid,Homemaker Services,LPN,Active,2026-12-20,,6,Leslie Alvarado,+1-646-467-7547x4041
 292,Heather,Smith,54966 Hopkins Rapid,Collinfurt,VT,93651,715-275-7477,LTC Insurance,Skilled Nursing,CNA,Active,2026-12-20,,28,Daniel Smith,(434)502-8814x174
 293,Sarah,Wilkinson,53225 Wilson Locks Apt. 070,Sandraview,VA,35049,348-996-4573x5315,Medicaid,Homemaker Services,CHHA,Active,2026-12-20,,6,Robin Bennett,+1-679-421-9513x1635
+294,Kristina,Scott,6176 Steven Rest Apt. 975,Port Christopher,NV,42460,(850)596-5257x68616,Medicare,Personal Care,CHHA,Active,2026-12-22,,6,Rachel Watts,982-531-9455
+295,Megan,Proctor,69035 Coleman Plain,Alvaradoland,WA,26696,001-249-673-4452,Medicaid,Companion Care,RN,Active,2026-12-22,,4,James Moore,+1-582-324-0429x1843
