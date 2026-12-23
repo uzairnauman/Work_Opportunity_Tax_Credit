@@ -68,7 +68,7 @@ client_id,first_name,last_name,address,city,state,zip,primary_phone,payer_type,c
 67,Benjamin,Ballard,98377 Thompson Summit Suite 687,Ryanberg,AR,74291,001-465-879-2315,Medicare,Personal Care,CHHA,Active,2026-07-22,,6,Scott Lee,001-963-408-2612x99182
 68,Jeffrey,Wilkerson,1869 Barton Mission,East Kaylatown,UT,55032,440-532-3823,Private Pay,Respite Care,CG,Discharged - Completed,2026-07-22,2026-08-13,4,Robin Arnold,600-540-0178
 69,Sara,Brown,685 Brown Club,South Riley,MP,83418,226-699-5766,VA Benefits,Companion Care,RN,Active,2026-07-22,,8,Kevin Mckenzie,+1-557-605-9927x212
-70,Brian,Frederick,58718 Jerry Corners Apt. 389,Garciaburgh,FM,82045,001-707-732-7989,Medicaid,Homemaker Services,RN,Active,2026-07-23,,8,Meghan Huynh,+1-975-272-5502x5517
+70,Brian,Frederick,58718 Jerry Corners Apt. 389,Garciaburgh,FM,82045,001-707-732-7989,Medicaid,Homemaker Services,RN,Discharged - Completed,2026-07-23,2026-12-23,8,Meghan Huynh,+1-975-272-5502x5517
 71,Kara,Williams,591 Craig Union,Waltershire,AR,73379,(397)803-7090,LTC Insurance,Skilled Nursing,LPN,Discharged - Family Request,2026-07-24,2026-09-12,6,Megan Evans,(401)644-9883x9723
 72,Michelle,Johnson,5600 Johnston Motorway Suite 521,Millershire,WY,54068,001-593-610-7898x28646,Medicaid,Skilled Nursing,CNA,Active,2026-07-25,,28,Charlotte Gomez,+1-550-826-9945x21538
 73,John,Williamson,670 Jackson Mills Suite 809,West Jeffrey,DE,70823,560.911.2587x27401,Private Pay,Respite Care,CG,Discharged - Completed,2026-07-25,2026-11-28,20,Troy Perkins,(295)322-6061x58584
@@ -294,3 +294,6 @@ client_id,first_name,last_name,address,city,state,zip,primary_phone,payer_type,c
 293,Sarah,Wilkinson,53225 Wilson Locks Apt. 070,Sandraview,VA,35049,348-996-4573x5315,Medicaid,Homemaker Services,CHHA,Active,2026-12-20,,6,Robin Bennett,+1-679-421-9513x1635
 294,Kristina,Scott,6176 Steven Rest Apt. 975,Port Christopher,NV,42460,(850)596-5257x68616,Medicare,Personal Care,CHHA,Active,2026-12-22,,6,Rachel Watts,982-531-9455
 295,Megan,Proctor,69035 Coleman Plain,Alvaradoland,WA,26696,001-249-673-4452,Medicaid,Companion Care,RN,Active,2026-12-22,,4,James Moore,+1-582-324-0429x1843
+296,Sara,Hicks,8916 Michael Road Suite 286,North Joseph,AZ,91758,(375)292-2817,Medicare,Respite Care,RN,Active,2026-12-23,,40,Amy Fletcher,584-636-1715
+297,Rebecca,Baker,48528 Hughes Grove Apt. 509,West Caitlin,MN,66736,331.517.8694,Medicare,Companion Care,LPN,Active,2026-12-23,,10,Dana Bradley,+1-778-393-2961
+298,Melissa,Garcia,960 Allison Pike,North Allison,NV,83819,001-642-695-1373x1094,LTC Insurance,Personal Care,LPN,Active,2026-12-23,,28,Ronald Brown,+1-691-885-4399
