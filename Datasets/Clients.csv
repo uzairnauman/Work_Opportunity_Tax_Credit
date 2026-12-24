@@ -204,7 +204,7 @@ client_id,first_name,last_name,address,city,state,zip,primary_phone,payer_type,c
 203,Sydney,Ibarra,4923 Jennifer Isle,West Andrew,VA,1279,(253)612-8304x195,Private Pay,Companion Care,LPN,Active,2026-10-20,,20,Kevin Gilbert,395-570-8533x0341
 204,Carol,Carpenter,682 Glenn Haven,North Annette,IN,21797,+1-894-389-9706,LTC Insurance,Skilled Nursing,LPN,Active,2026-10-20,,6,Penny Hendrix,961-626-8856x844
 205,Alex,Francis,5985 Emily Plain,Bonniestad,LA,46049,351.243.9474x87667,Medicare,Personal Care,CG,Active,2026-10-21,,28,Wendy Collins,(932)390-0627
-206,Randy,Hurst,55742 Lisa Lock Apt. 154,Montgomerybury,FL,76431,(845)477-5474x35326,VA Benefits,Respite Care,CG,Active,2026-10-21,,28,Mark Fletcher,+1-215-762-0174
+206,Randy,Hurst,55742 Lisa Lock Apt. 154,Montgomerybury,FL,76431,(845)477-5474x35326,VA Benefits,Respite Care,CG,Discharged - Completed,2026-10-21,2026-12-24,28,Mark Fletcher,+1-215-762-0174
 207,Tiffany,Kennedy,210 Johnson Points,Maddoxstad,TN,91591,296.422.3873,LTC Insurance,Companion Care,CHHA,Discharged - Family Request,2026-10-22,2026-12-02,4,Morgan Miller,+1-806-883-7593x1697
 208,Daniel,Scott,237 Joseph Wells,Rileytown,PR,69180,698.870.8803,Medicaid,Homemaker Services,LPN,Active,2026-10-22,,40,Shelly Noble,554.376.6556x9119
 209,Jessica,Williams,031 Nathaniel Overpass Apt. 881,Bentleyborough,IN,69896,001-815-510-0152x8060,Private Pay,Homemaker Services,CNA,Active,2026-10-23,,8,Jacob Walker,927.522.1039x0978
@@ -297,3 +297,4 @@ client_id,first_name,last_name,address,city,state,zip,primary_phone,payer_type,c
 296,Sara,Hicks,8916 Michael Road Suite 286,North Joseph,AZ,91758,(375)292-2817,Medicare,Respite Care,RN,Active,2026-12-23,,40,Amy Fletcher,584-636-1715
 297,Rebecca,Baker,48528 Hughes Grove Apt. 509,West Caitlin,MN,66736,331.517.8694,Medicare,Companion Care,LPN,Active,2026-12-23,,10,Dana Bradley,+1-778-393-2961
 298,Melissa,Garcia,960 Allison Pike,North Allison,NV,83819,001-642-695-1373x1094,LTC Insurance,Personal Care,LPN,Active,2026-12-23,,28,Ronald Brown,+1-691-885-4399
+299,Thomas,Dixon,146 Jonathan Wall Suite 770,East Denise,FM,49677,+1-585-638-4832,VA Benefits,Companion Care,LPN,Active,2026-12-24,,40,Wesley West,+1-850-784-7652x8782
